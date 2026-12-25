@@ -4,4 +4,4 @@ isPrime n =
 primes = filter isPrime [2..]
 
 main = do
-  print (primes !! 10000)
+  print $ primes !! 10000
